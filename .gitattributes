@@ -1,0 +1,2 @@
+# Licence texts are kept byte for byte, whatever git's line-ending setting: the CI compares them.
+LICENSES/** -text

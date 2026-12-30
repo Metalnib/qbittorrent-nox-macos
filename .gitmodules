@@ -1,0 +1,6 @@
+[submodule "src/qbittorrent"]
+	path = src/qbittorrent
+	url = https://github.com/qbittorrent/qBittorrent.git
+[submodule "src/libtorrent"]
+	path = src/libtorrent
+	url = https://github.com/arvidn/libtorrent.git
