@@ -192,5 +192,5 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           gh release create "$TAG" --draft --verify-tag --title "qbittorrent-nox ${TAG#v}" \
-            --notes "Unofficial build of qbittorrent-nox, made for Vipera. README.md says how to check these files." \
+            --notes "Unofficial build of qbittorrent-nox, made for Vipera. CHECKING.md says how to check these files." \
             out/release/*

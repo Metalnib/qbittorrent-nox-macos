@@ -18,7 +18,7 @@ In the files of this repository:
   `keys/allowed_signers`, made with the key's PIN and a touch.
 
 The last check stops mistakes, not someone who controls the account: they could push a workflow without it. They cannot
-make the key's signature, so the [README](README.md#check-your-download) checks the signature and the commit a file was built
+make the key's signature, so the [check of a download](CHECKING.md) covers the signature and the commit a file was built
 from.
 
 In the repository's settings, all of which must be in place before the first release, the first one before any run:
